@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bright Smile Dental Studio | Premium Dental Care</title>
+    <meta name="description" content="Experience world-class dental care at Bright Smile Dental Studio. Modern technology meets personalized comfort.">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230d9488' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M7 12c.572 1.142 1.428 2.571 4 2.571 2.571 0 3.428-1.429 4-2.571'/><path d='M7 9h.01'/><path d='M17 9h.01'/><rect width='18' height='18' x='3' y='3' rx='4'/></svg>">
+</head>
+<body>
+    <header id="header">
+        <div class="container">
+            <nav>
+                <a href="#" class="logo">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-smile"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+                    <span>Bright Smile</span>
+                </a>
+                <div class="nav-links">
+                    <a href="#services" class="nav-link">Services</a>
+                    <a href="#about" class="nav-link">About</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                    <a href="/admin.html" class="nav-link">Admin Portal</a>
+                    <button class="btn btn-primary" id="book-btn">Book Now</button>
+                    <button id="theme-toggle" class="btn btn-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-moon"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="container">
+                <div class="hero-content">
+                    <h1 class="reveal">Transforming Lives, One <span class="text-gradient">Smile</span> At A Time.</h1>
+                    <p class="reveal" style="animation-delay: 0.1s">Experience premium dental care with our team of specialists. We combine advanced technology with a gentle touch to give you the healthy, beautiful smile you deserve.</p>
+                    <div class="hero-actions reveal" style="animation-delay: 0.2s">
+                        <button class="btn btn-primary btn-lg open-booking">Schedule Appointment</button>
+                        <button class="btn btn-outline btn-lg">View Our Work</button>
+                    </div>
+                    <div class="hero-stats reveal" style="animation-delay: 0.3s">
+                        <div class="stat">
+                            <span class="stat-value">15k+</span>
+                            <span class="stat-label">Happy Patients</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-value">20+</span>
+                            <span class="stat-label">Specialists</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-value">12+</span>
+                            <span class="stat-label">Years Exp.</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image reveal" style="animation-delay: 0.4s">
+                    <div class="image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?q=80&w=2070&auto=format&fit=crop" alt="Modern Dental Clinic">
+                        <div class="image-accent"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services" id="services">
+            <div class="container">
+                <div class="section-header">
+                    <span class="badge">Our Expertise</span>
+                    <h2>Premium Services</h2>
+                    <p>Comprehensive dental solutions tailored to your unique needs.</p>
+                </div>
+                <div class="services-grid" id="services-container">
+                    <!-- Dynamic services will be injected here -->
+                    <div class="loader"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Booking Modal -->
+        <div id="booking-modal" class="modal">
+            <div class="modal-content glass">
+                <div class="modal-header">
+                    <h3>Book Your Appointment</h3>
+                    <button class="close-modal">&times;</button>
+                </div>
+                <form id="booking-form">
+                    <div class="form-step active" data-step="1">
+                        <h4>Select a Service</h4>
+                        <div class="service-selection" id="modal-services">
+                            <!-- Services injected here -->
+                        </div>
+                    </div>
+                    <div class="form-step" data-step="2">
+                        <h4>Choose Date & Time</h4>
+                        <div class="booking-calendar-wrapper">
+                            <input type="date" id="appointment-date" required min="">
+                            <div class="time-slots" id="time-slots-container">
+                                <!-- Time slots injected here -->
+                                <p class="placeholder-text">Please select a date to see available slots.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-step" data-step="3">
+                        <h4>Your Information</h4>
+                        <div class="form-grid">
+                            <div class="input-group">
+                                <label for="full_name">Full Name</label>
+                                <input type="text" id="full_name" required placeholder="John Doe">
+                            </div>
+                            <div class="input-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" required placeholder="john@example.com">
+                            </div>
+                            <div class="input-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" required placeholder="+1 555 000 0000">
+                            </div>
+                            <div class="input-group full-width">
+                                <label for="notes">Special Notes (Optional)</label>
+                                <textarea id="notes" placeholder="Any specific concerns?"></textarea>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" id="prev-step" class="btn btn-outline" style="display: none;">Back</button>
+                        <button type="button" id="next-step" class="btn btn-primary">Continue</button>
+                        <button type="submit" id="submit-booking" class="btn btn-primary" style="display: none;">Confirm Booking</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-info">
+                    <a href="#" class="logo">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-smile"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+                        <span>Bright Smile</span>
+                    </a>
+                    <p>Providing the best dental care in the city. We believe everyone deserves a healthy smile.</p>
+                </div>
+                <div class="footer-links">
+                    <h5>Quick Links</h5>
+                    <a href="#services">Services</a>
+                    <a href="#about">About Us</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="footer-contact">
+                    <h5>Contact Us</h5>
+                    <p id="clinic-address">123 Main Street, New York, NY</p>
+                    <p id="clinic-phone">+1 555 123 4567</p>
+                    <p id="clinic-email">hello@brightsmile.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Bright Smile Dental Studio. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module" src="./main.js"></script>
+</body>
+</html>
